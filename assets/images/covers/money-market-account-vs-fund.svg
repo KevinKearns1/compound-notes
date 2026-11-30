@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="A bank building with a shield icon next to a brokerage ticket with a small wobble drawn in its price line, illustrating a money market account's FDIC-insured stability compared to a money market fund's small, real principal risk">
+  <defs>
+    <pattern id="hatch72" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1E2A20" stroke-width="1" opacity="0.3"/>
+    </pattern>
+    <filter id="grain72" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="400" fill="#E3E7D9"/>
+
+  <!-- left: bank building, FDIC-insured, rock solid -->
+  <g transform="translate(150,0)">
+    <path d="M-80,160 L0,110 L80,160 Z" fill="#54604F" stroke="#1E2A20" stroke-width="2.2"/>
+    <rect x="-70" y="160" width="140" height="110" fill="#DCE2D0" stroke="#1E2A20" stroke-width="2.2"/>
+    <g fill="#1E2A20" opacity="0.6">
+      <rect x="-55" y="180" width="12" height="80"/>
+      <rect x="-31" y="180" width="12" height="80"/>
+      <rect x="-7" y="180" width="12" height="80"/>
+      <rect x="17" y="180" width="12" height="80"/>
+      <rect x="41" y="180" width="12" height="80"/>
+    </g>
+    <!-- shield badge, fully solid, no wobble -->
+    <g transform="translate(0,95)">
+      <path d="M-20,-18 L20,-18 L20,8 Q20,26 0,34 Q-20,26 -20,8 Z" fill="#1B6E5C" stroke="#1E2A20" stroke-width="2.2"/>
+      <path d="M-10,0 L-3,9 L12,-9" fill="none" stroke="#E3E7D9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="0" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1E2A20" opacity="0.65">money market account</text>
+    <text x="0" y="316" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.5">FDIC-insured deposit</text>
+  </g>
+
+  <!-- right: brokerage ticket with a price line that wobbles once -->
+  <g transform="translate(440,0)">
+    <rect x="-70" y="100" width="140" height="170" rx="6" fill="#DCE2D0" stroke="#1E2A20" stroke-width="2.2"/>
+    <text x="0" y="130" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1E2A20" opacity="0.6">NAV $1.00</text>
+    <!-- the price line: flat, then one small dip, then flat again -->
+    <path d="M-50,160 L-20,160 L-5,160 L10,180 L25,160 L50,160" fill="none" stroke="#A9781F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="10" cy="180" r="4" fill="#A9781F"/>
+    <text x="10" y="205" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#A9781F">97 cents, 2008</text>
+    <text x="0" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1E2A20" opacity="0.65">money market fund</text>
+    <text x="0" y="316" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.5">uninsured investment</text>
+  </g>
+
+  <ellipse cx="300" cy="350" rx="230" ry="9" fill="url(#hatch72)" opacity="0.2"/>
+
+  <rect width="600" height="400" filter="url(#grain72)" style="mix-blend-mode:multiply" opacity="0.5"/>
+</svg>

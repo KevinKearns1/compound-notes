@@ -11,7 +11,7 @@ reading_time: 7
 cover: /assets/images/covers/sipc-insurance.svg
 image: /assets/images/covers/sipc-insurance.png
 cover_alt: "A shield protecting a brokerage building from collapsing, standing next to a stock chart falling through a gap in that same shield, illustrating that SIPC protects against a brokerage's failure but not against investment losses"
-related: [what-is-a-brokerage-account, high-yield-savings-accounts, what-is-a-roth-ira]
+related: [what-is-a-brokerage-account, high-yield-savings-accounts, what-is-a-roth-ira, money-market-account-vs-fund]
 ---
 
 I mentioned [SIPC protection]({{ '/what-is-a-brokerage-account/' | relative_url }}) as the brokerage-account equivalent of FDIC insurance without ever explaining the one way it isn't equivalent at all — and it's the exact gap that matters most.
