@@ -12,7 +12,7 @@ reading_time: 7
 cover: /assets/images/covers/money-market-account-vs-fund.svg
 image: /assets/images/covers/money-market-account-vs-fund.png
 cover_alt: "A bank building with a shield icon next to a brokerage ticket with a small wobble drawn in its price line, illustrating a money market account's FDIC-insured stability compared to a money market fund's small, real principal risk"
-related: [sipc-insurance-explained, high-yield-savings-accounts, cd-vs-high-yield-savings, what-is-a-brokerage-account]
+related: [sipc-insurance-explained, high-yield-savings-accounts, cd-vs-high-yield-savings, what-is-a-brokerage-account, treasury-bills-explained]
 ---
 
 I wrote about [what SIPC insurance does and doesn't cover]({{ '/sipc-insurance-explained/' | relative_url }}) — replacing lost securities, never covering investment losses — without ever getting to the one everyday product where that line matters most. "Money market account" and "money market fund" sound like the same phrase with an extra word. They're not the same product, they're not insured the same way, and one of them has actually lost money for real people once.

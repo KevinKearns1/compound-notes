@@ -12,7 +12,7 @@ reading_time: 7
 cover: /assets/images/covers/i-bonds.svg
 image: /assets/images/covers/i-bonds.png
 cover_alt: "A jar of coins with a dial on its side tracking a rising inflation line, illustrating a savings bond whose rate moves directly with inflation"
-related: [what-is-inflation, high-yield-savings-accounts, cd-vs-high-yield-savings, emergency-fund-how-much]
+related: [what-is-inflation, high-yield-savings-accounts, cd-vs-high-yield-savings, emergency-fund-how-much, treasury-bills-explained]
 ---
 
 I've written about [high-yield savings accounts]({{ '/high-yield-savings-accounts/' | relative_url }}) and [CDs]({{ '/cd-vs-high-yield-savings/' | relative_url }}) as places for safe cash to sit, both offered by banks. There's a third option that doesn't come from a bank at all — issued directly by the U.S. Treasury, with a rate formula built around inflation itself, and a set of access rules that make it a genuinely different tool, not just a third flavor of the same thing.
