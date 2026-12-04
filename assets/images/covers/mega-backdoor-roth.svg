@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="A 401(k) container already filled to its normal line, with a second, much larger after-tax compartment opening up beside it that also drains into the Roth side, illustrating the mega backdoor Roth's extra contribution room">
+  <defs>
+    <pattern id="hatch76" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1E2A20" stroke-width="1" opacity="0.3"/>
+    </pattern>
+    <filter id="grain76" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="400" fill="#E3E7D9"/>
+
+  <!-- left compartment: regular 401(k) deferral, shorter -->
+  <g transform="translate(190,0)">
+    <rect x="-55" y="130" width="110" height="130" rx="4" fill="#DCE2D0" stroke="#1E2A20" stroke-width="2.2"/>
+    <g fill="#1B6E5C" opacity="0.9">
+      <ellipse cx="0" cy="200" rx="40" ry="7"/>
+      <ellipse cx="0" cy="216" rx="39" ry="7"/>
+      <ellipse cx="0" cy="232" rx="38" ry="7"/>
+    </g>
+    <text x="0" y="290" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1E2A20" opacity="0.65">regular 401(k)</text>
+    <text x="0" y="306" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.5">$24,500</text>
+  </g>
+
+  <!-- right compartment: after-tax room, much taller -->
+  <g transform="translate(380,0)">
+    <rect x="-55" y="60" width="110" height="200" rx="4" fill="#DCE2D0" stroke="#1E2A20" stroke-width="2.2"/>
+    <g fill="#A9781F" opacity="0.9">
+      <ellipse cx="0" cy="130" rx="40" ry="7"/>
+      <ellipse cx="0" cy="146" rx="39.5" ry="7"/>
+      <ellipse cx="0" cy="162" rx="39" ry="7"/>
+      <ellipse cx="0" cy="178" rx="38.5" ry="7"/>
+      <ellipse cx="0" cy="194" rx="38" ry="7"/>
+      <ellipse cx="0" cy="210" rx="37.5" ry="7"/>
+      <ellipse cx="0" cy="226" rx="37" ry="7"/>
+    </g>
+    <text x="0" y="290" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1E2A20" opacity="0.65">after-tax room</text>
+    <text x="0" y="306" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.5">$39,500</text>
+  </g>
+
+  <!-- dashed cap line at 72,000 total -->
+  <line x1="110" y1="60" x2="460" y2="60" stroke="#1E2A20" stroke-width="1.2" stroke-dasharray="4,4" opacity="0.4"/>
+  <text x="300" y="46" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#1E2A20" opacity="0.55">combined cap: $72,000</text>
+
+  <!-- both draining down into a shared Roth pool -->
+  <path d="M190,260 Q285,300 285,330" fill="none" stroke="#1E2A20" stroke-width="1.8" opacity="0.5"/>
+  <path d="M380,260 Q315,300 315,330" fill="none" stroke="#1E2A20" stroke-width="1.8" opacity="0.5"/>
+  <ellipse cx="300" cy="340" rx="60" ry="14" fill="#1B6E5C" opacity="0.8" stroke="#1E2A20" stroke-width="2"/>
+  <text x="300" y="345" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#E3E7D9">ROTH</text>
+
+  <ellipse cx="300" cy="372" rx="240" ry="7" fill="url(#hatch76)" opacity="0.2"/>
+
+  <rect width="600" height="400" filter="url(#grain76)" style="mix-blend-mode:multiply" opacity="0.5"/>
+</svg>

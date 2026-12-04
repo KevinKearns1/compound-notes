@@ -12,7 +12,7 @@ reading_time: 7
 cover: /assets/images/covers/sep-ira-vs-solo-401k.svg
 image: /assets/images/covers/sep-ira-vs-solo-401k.png
 cover_alt: "Two jars side by side labeled SEP-IRA and Solo 401(k), the SEP-IRA jar filled partway with one color and the Solo 401(k) jar filled much higher with two stacked colors representing an employee and an employer contribution"
-related: [w2-vs-1099, 401k-employer-match, traditional-vs-roth-401k, quarterly-estimated-taxes-safe-harbor, 403b-vs-457b-explained]
+related: [w2-vs-1099, 401k-employer-match, traditional-vs-roth-401k, quarterly-estimated-taxes-safe-harbor, 403b-vs-457b-explained, mega-backdoor-roth-explained]
 ---
 
 I wrote about [W-2 vs. 1099 income]({{ '/w2-vs-1099/' | relative_url }}) and, at the end, waved at "investing in a brokerage account or IRA" as if that covered it for self-employed earners. It doesn't. A regular IRA caps out at $7,500 for 2026 — fine for a W-2 employee stacking it on top of a 401(k), but a rounding error for someone whose 1099 income *is* the whole retirement plan. There are two accounts built specifically for self-employment income that go far beyond that, and the gap between them is bigger than it looks.
