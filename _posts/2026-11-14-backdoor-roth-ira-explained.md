@@ -12,7 +12,7 @@ reading_time: 7
 cover: /assets/images/covers/backdoor-roth.svg
 image: /assets/images/covers/backdoor-roth.png
 cover_alt: "A locked front door labeled Roth IRA with a side door propped open behind it, with a warning sign on the side door showing a mixed pool of coins, illustrating the backdoor Roth workaround and the pro-rata rule that can tax it"
-related: [traditional-vs-roth-401k, what-is-a-roth-ira, traditional-vs-roth-ira, roth-conversion-explained, mega-backdoor-roth-explained]
+related: [traditional-vs-roth-401k, what-is-a-roth-ira, traditional-vs-roth-ira, roth-conversion-explained, mega-backdoor-roth-explained, 529-to-roth-ira-rollover]
 ---
 
 I wrote that a Roth 401(k) is "close to the only way" a high earner locked out of a [Roth IRA]({{ '/what-is-a-roth-ira/' | relative_url }}) gets tax-free retirement growth — which undersold it. There's a second path, commonly called the backdoor Roth IRA, described everywhere as a simple two-step move. It is simple, mechanically. It also has a specific, well-documented way to quietly stop being tax-free, and that part gets left out far more often than it should.
