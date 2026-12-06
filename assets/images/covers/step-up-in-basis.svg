@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="A tall ladder of stacked gains next to inherited stock, with everything below a line marked date of death erased and the basis reset to that line, illustrating decades of unrealized gain disappearing for tax purposes">
+  <defs>
+    <pattern id="hatch78" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1E2A20" stroke-width="1" opacity="0.3"/>
+    </pattern>
+    <pattern id="erasedHatch78" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#1E2A20" stroke-width="1.6" opacity="0.5"/>
+    </pattern>
+    <filter id="grain78" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="400" fill="#E3E7D9"/>
+
+  <!-- axis -->
+  <line x1="120" y1="320" x2="120" y2="70" stroke="#1E2A20" stroke-width="2" opacity="0.5"/>
+  <line x1="120" y1="320" x2="480" y2="320" stroke="#1E2A20" stroke-width="2" opacity="0.5"/>
+
+  <!-- the growth column: full height, original purchase to current value, entirely erased by the step-up -->
+  <rect x="250" y="90" width="80" height="230" fill="#1B6E5C" opacity="0.85" stroke="#1E2A20" stroke-width="2"/>
+  <rect x="250" y="90" width="80" height="230" fill="url(#erasedHatch78)" opacity="0.85"/>
+
+  <!-- the step-up line, right at the top: this is the new basis going forward -->
+  <line x1="200" y1="90" x2="400" y2="90" stroke="#A9781F" stroke-width="2.6" stroke-dasharray="6,4"/>
+  <text x="410" y="80" font-family="IBM Plex Mono, monospace" font-size="11" fill="#A9781F">date of death --</text>
+  <text x="410" y="96" font-family="IBM Plex Mono, monospace" font-size="11" fill="#A9781F">new basis resets here</text>
+
+  <!-- labels -->
+  <text x="290" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1E2A20" opacity="0.65">inherited stock</text>
+
+  <text x="290" y="78" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1E2A20" opacity="0.7">$200,000</text>
+  <text x="290" y="305" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#E3E7D9">$5,000</text>
+
+  <text x="120" y="60" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1E2A20" opacity="0.6">value</text>
+
+  <text x="410" y="190" font-family="IBM Plex Mono, monospace" font-size="11" fill="#1E2A20" opacity="0.6">$195,000 of</text>
+  <text x="410" y="206" font-family="IBM Plex Mono, monospace" font-size="11" fill="#1E2A20" opacity="0.6">gain, erased</text>
+
+  <ellipse cx="300" cy="350" rx="230" ry="9" fill="url(#hatch78)" opacity="0.2"/>
+
+  <rect width="600" height="400" filter="url(#grain78)" style="mix-blend-mode:multiply" opacity="0.5"/>
+</svg>
