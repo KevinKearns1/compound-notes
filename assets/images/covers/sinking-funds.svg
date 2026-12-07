@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Several small labeled jars each filling up gradually toward a specific future expense, next to one larger general jar labeled emergency fund, illustrating separate sinking funds for known future costs versus one fund for the unknown">
+  <defs>
+    <pattern id="hatch79" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1E2A20" stroke-width="1" opacity="0.3"/>
+    </pattern>
+    <filter id="grain79" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="400" fill="#E3E7D9"/>
+
+  <!-- three small sinking-fund jars -->
+  <g transform="translate(90,0)">
+    <path d="M-16,200 L16,200 L11,275 Q11,283 3,283 L-3,283 Q-11,283 -11,275 Z" fill="#DCE2D0" stroke="#1E2A20" stroke-width="2"/>
+    <g fill="#A9781F" opacity="0.9">
+      <ellipse cx="0" cy="230" rx="11" ry="4.5"/>
+      <ellipse cx="0" cy="242" rx="10.7" ry="4.5"/>
+      <ellipse cx="0" cy="254" rx="10.4" ry="4.5"/>
+      <ellipse cx="0" cy="266" rx="10" ry="4.5"/>
+    </g>
+    <text x="0" y="305" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">car</text>
+  </g>
+
+  <g transform="translate(180,0)">
+    <path d="M-16,200 L16,200 L11,275 Q11,283 3,283 L-3,283 Q-11,283 -11,275 Z" fill="#DCE2D0" stroke="#1E2A20" stroke-width="2"/>
+    <g fill="#1B6E5C" opacity="0.9">
+      <ellipse cx="0" cy="250" rx="11" ry="4.5"/>
+      <ellipse cx="0" cy="262" rx="10.5" ry="4.5"/>
+    </g>
+    <text x="0" y="305" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">insurance</text>
+  </g>
+
+  <g transform="translate(270,0)">
+    <path d="M-16,200 L16,200 L11,275 Q11,283 3,283 L-3,283 Q-11,283 -11,275 Z" fill="#DCE2D0" stroke="#1E2A20" stroke-width="2"/>
+    <g fill="#79843B" opacity="0.9">
+      <ellipse cx="0" cy="240" rx="11" ry="4.5"/>
+      <ellipse cx="0" cy="252" rx="10.6" ry="4.5"/>
+      <ellipse cx="0" cy="264" rx="10.2" ry="4.5"/>
+    </g>
+    <text x="0" y="305" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">holidays</text>
+  </g>
+
+  <!-- divider -->
+  <line x1="345" y1="150" x2="345" y2="300" stroke="#1E2A20" stroke-width="1.2" stroke-dasharray="4,4" opacity="0.3"/>
+
+  <!-- one larger emergency-fund jar -->
+  <g transform="translate(450,0)">
+    <path d="M-45,150 L45,150 L32,280 Q32,295 17,295 L-17,295 Q-32,295 -32,280 Z" fill="#DCE2D0" stroke="#1E2A20" stroke-width="2.4"/>
+    <g fill="#54604F" opacity="0.9">
+      <ellipse cx="0" cy="210" rx="30" ry="7"/>
+      <ellipse cx="0" cy="228" rx="29" ry="7"/>
+      <ellipse cx="0" cy="246" rx="28" ry="7"/>
+      <ellipse cx="0" cy="264" rx="27" ry="7"/>
+    </g>
+    <text x="0" y="325" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1E2A20" opacity="0.65">emergency fund</text>
+    <text x="0" y="341" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.5">one fund, for the unknown</text>
+  </g>
+
+  <text x="180" y="130" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1E2A20" opacity="0.55">separate funds, for the known</text>
+
+  <ellipse cx="300" cy="360" rx="250" ry="9" fill="url(#hatch79)" opacity="0.2"/>
+
+  <rect width="600" height="400" filter="url(#grain79)" style="mix-blend-mode:multiply" opacity="0.5"/>
+</svg>
