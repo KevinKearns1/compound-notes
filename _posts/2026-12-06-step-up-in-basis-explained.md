@@ -12,7 +12,7 @@ reading_time: 7
 cover: /assets/images/covers/step-up-in-basis.svg
 image: /assets/images/covers/step-up-in-basis.png
 cover_alt: "A tall ladder of stacked gains next to inherited stock, with everything below a line marked 'date of death' erased and the basis reset to that line, illustrating decades of unrealized gain disappearing for tax purposes"
-related: [what-is-cost-basis, capital-gains-tax-explained, beneficiary-designations-override-your-will, what-is-a-brokerage-account]
+related: [what-is-cost-basis, capital-gains-tax-explained, beneficiary-designations-override-your-will, what-is-a-brokerage-account, gift-tax-explained]
 ---
 
 I wrote about [cost basis]({{ '/what-is-cost-basis/' | relative_url }}) and gave inherited stock exactly one sentence: it generally gets a "stepped-up" basis that can eliminate decades of unrealized gain from ever being taxed. True, and seriously underselling what that actually means in dollars.

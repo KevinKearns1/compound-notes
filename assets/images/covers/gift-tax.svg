@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="A wrapped gift box passing from one hand to another with a tax form hovering near the giver's side only, crossed out entirely on the receiver's side, illustrating that the giver, not the recipient, is ever responsible for gift tax">
+  <defs>
+    <pattern id="hatch80" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1E2A20" stroke-width="1" opacity="0.3"/>
+    </pattern>
+    <filter id="grain80" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="400" fill="#E3E7D9"/>
+
+  <!-- the gift box, center -->
+  <g transform="translate(300,210)">
+    <rect x="-55" y="-30" width="110" height="80" fill="#A9781F" stroke="#1E2A20" stroke-width="2.2"/>
+    <rect x="-55" y="-30" width="110" height="18" fill="#1B6E5C" opacity="0.9" stroke="#1E2A20" stroke-width="2"/>
+    <rect x="-7" y="-30" width="14" height="80" fill="#1B6E5C" opacity="0.9"/>
+    <path d="M-7,-30 Q-30,-55 -55,-38" fill="none" stroke="#1B6E5C" stroke-width="6" opacity="0.9"/>
+    <path d="M7,-30 Q30,-55 55,-38" fill="none" stroke="#1B6E5C" stroke-width="6" opacity="0.9"/>
+  </g>
+
+  <!-- left: giver side, with a tax form hovering -->
+  <g transform="translate(130,130)">
+    <text x="0" y="-70" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1E2A20" opacity="0.7">the giver</text>
+    <rect x="-28" y="-40" width="56" height="70" rx="3" fill="#DCE2D0" stroke="#1E2A20" stroke-width="2"/>
+    <line x1="-18" y1="-22" x2="18" y2="-22" stroke="#1E2A20" stroke-width="1.6" opacity="0.5"/>
+    <line x1="-18" y1="-10" x2="18" y2="-10" stroke="#1E2A20" stroke-width="1.6" opacity="0.5"/>
+    <line x1="-18" y1="2" x2="8" y2="2" stroke="#1E2A20" stroke-width="1.6" opacity="0.5"/>
+    <text x="0" y="48" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">Form 709,</text>
+    <text x="0" y="62" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">past $19,000</text>
+  </g>
+
+  <!-- right: recipient side, form crossed out -->
+  <g transform="translate(470,130)">
+    <text x="0" y="-70" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1E2A20" opacity="0.7">the recipient</text>
+    <rect x="-28" y="-40" width="56" height="70" rx="3" fill="#DCE2D0" stroke="#1E2A20" stroke-width="2" opacity="0.5"/>
+    <line x1="-18" y1="-22" x2="18" y2="-22" stroke="#1E2A20" stroke-width="1.6" opacity="0.3"/>
+    <line x1="-18" y1="-10" x2="18" y2="-10" stroke="#1E2A20" stroke-width="1.6" opacity="0.3"/>
+    <line x1="-32" y1="-44" x2="32" y2="34" stroke="#1B6E5C" stroke-width="4" stroke-linecap="round"/>
+    <text x="0" y="48" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">owes</text>
+    <text x="0" y="62" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">nothing, ever</text>
+  </g>
+
+  <!-- arrows showing the box passing left to right -->
+  <path d="M175,200 Q230,185 250,195" fill="none" stroke="#1E2A20" stroke-width="1.6" opacity="0.4" marker-end="url(#arrowgift)"/>
+  <path d="M350,195 Q400,185 425,200" fill="none" stroke="#1E2A20" stroke-width="1.6" opacity="0.4" marker-end="url(#arrowgift)"/>
+  <defs>
+    <marker id="arrowgift" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#1E2A20" opacity="0.5"/>
+    </marker>
+  </defs>
+
+  <ellipse cx="300" cy="340" rx="240" ry="9" fill="url(#hatch80)" opacity="0.2"/>
+
+  <rect width="600" height="400" filter="url(#grain80)" style="mix-blend-mode:multiply" opacity="0.5"/>
+</svg>
