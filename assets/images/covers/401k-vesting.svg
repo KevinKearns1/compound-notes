@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Two identical staircases of employer 401(k) contributions, one with a single locked gate that doesn't open until the top step and one with gates that open gradually at each step, illustrating cliff vesting versus graded vesting">
+  <defs>
+    <pattern id="hatch82" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1E2A20" stroke-width="1" opacity="0.3"/>
+    </pattern>
+    <filter id="grain82" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="400" fill="#E3E7D9"/>
+
+  <!-- left: cliff vesting staircase, locked until the top step -->
+  <g transform="translate(70,0)">
+    <text x="80" y="55" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1E2A20" opacity="0.7">cliff vesting</text>
+    <g fill="#54604F" opacity="0.85" stroke="#1E2A20" stroke-width="2">
+      <rect x="10" y="260" width="45" height="30"/>
+      <rect x="55" y="230" width="45" height="60"/>
+      <rect x="100" y="200" width="45" height="90"/>
+    </g>
+    <g fill="#1B6E5C" stroke="#1E2A20" stroke-width="2">
+      <rect x="145" y="170" width="45" height="120"/>
+    </g>
+    <!-- padlocks: closed on the first three, open on the vested (3rd-year) step -->
+    <g transform="translate(32,245)">
+      <rect x="-8" y="-2" width="16" height="12" rx="2" fill="#A9781F" stroke="#1E2A20" stroke-width="1.6"/>
+      <path d="M-5,-2 L-5,-9 Q-5,-15 0,-15 Q5,-15 5,-9 L5,-2" fill="none" stroke="#A9781F" stroke-width="2.4"/>
+    </g>
+    <g transform="translate(77,215)">
+      <rect x="-8" y="-2" width="16" height="12" rx="2" fill="#A9781F" stroke="#1E2A20" stroke-width="1.6"/>
+      <path d="M-5,-2 L-5,-9 Q-5,-15 0,-15 Q5,-15 5,-9 L5,-2" fill="none" stroke="#A9781F" stroke-width="2.4"/>
+    </g>
+    <g transform="translate(167,155)">
+      <rect x="-8" y="-2" width="16" height="12" rx="2" fill="#DCE2D0" stroke="#1E2A20" stroke-width="1.6"/>
+      <path d="M-5,-2 L-5,-9 Q-5,-15 0,-15 Q5,-15 5,-9 L7,-5" fill="none" stroke="#1E2A20" stroke-width="2.4" opacity="0.6"/>
+    </g>
+    <text x="30" y="305" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">0%</text>
+    <text x="77" y="305" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">0%</text>
+    <text x="167" y="305" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">100%</text>
+    <text x="100" y="325" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.45">years 1 through 3</text>
+  </g>
+
+  <!-- right: graded vesting staircase, opening gradually -->
+  <g transform="translate(360,0)">
+    <text x="80" y="55" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1E2A20" opacity="0.7">graded vesting</text>
+    <g fill="#54604F" opacity="0.85" stroke="#1E2A20" stroke-width="2">
+      <rect x="10" y="260" width="45" height="30"/>
+    </g>
+    <g fill="#79843B" opacity="0.85" stroke="#1E2A20" stroke-width="2">
+      <rect x="55" y="230" width="45" height="60"/>
+    </g>
+    <g fill="#1B6E5C" opacity="0.85" stroke="#1E2A20" stroke-width="2">
+      <rect x="100" y="200" width="45" height="90"/>
+    </g>
+    <g fill="#1B6E5C" stroke="#1E2A20" stroke-width="2">
+      <rect x="145" y="170" width="45" height="120"/>
+    </g>
+    <g transform="translate(32,245)">
+      <rect x="-8" y="-2" width="16" height="12" rx="2" fill="#A9781F" stroke="#1E2A20" stroke-width="1.6"/>
+      <path d="M-5,-2 L-5,-9 Q-5,-15 0,-15 Q5,-15 5,-9 L5,-2" fill="none" stroke="#A9781F" stroke-width="2.4"/>
+    </g>
+    <g transform="translate(77,215)">
+      <rect x="-8" y="-2" width="16" height="12" rx="2" fill="#A9781F" stroke="#1E2A20" stroke-width="1.6" opacity="0.6"/>
+      <path d="M-5,-2 L-5,-9 Q-5,-15 0,-15 Q5,-15 5,-9 L6,-4" fill="none" stroke="#A9781F" stroke-width="2.4" opacity="0.6"/>
+    </g>
+    <g transform="translate(122,185)">
+      <rect x="-8" y="-2" width="16" height="12" rx="2" fill="#DCE2D0" stroke="#1E2A20" stroke-width="1.6" opacity="0.5"/>
+      <path d="M-5,-2 L-5,-9 Q-5,-15 0,-15 Q5,-15 5,-9 L7,-5" fill="none" stroke="#1E2A20" stroke-width="2.4" opacity="0.4"/>
+    </g>
+    <g transform="translate(167,155)">
+      <rect x="-8" y="-2" width="16" height="12" rx="2" fill="#DCE2D0" stroke="#1E2A20" stroke-width="1.6"/>
+      <path d="M-5,-2 L-5,-9 Q-5,-15 0,-15 Q5,-15 5,-9 L7,-5" fill="none" stroke="#1E2A20" stroke-width="2.4" opacity="0.6"/>
+    </g>
+    <text x="30" y="305" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">0%</text>
+    <text x="77" y="305" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">20%</text>
+    <text x="122" y="305" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">40%</text>
+    <text x="167" y="305" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">60%</text>
+    <text x="100" y="325" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.45">years 1 through 4</text>
+  </g>
+
+  <ellipse cx="300" cy="350" rx="260" ry="9" fill="url(#hatch82)" opacity="0.2"/>
+
+  <rect width="600" height="400" filter="url(#grain82)" style="mix-blend-mode:multiply" opacity="0.5"/>
+</svg>
