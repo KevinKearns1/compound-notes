@@ -12,7 +12,7 @@ reading_time: 7
 cover: /assets/images/covers/roth-conversion.svg
 image: /assets/images/covers/roth-conversion.png
 cover_alt: "A pile of coins labeled pre-tax moving through a toll gate labeled pay tax here into a second pile of coins labeled Roth, with the gate shown shorter in one scenario and taller in another, illustrating paying a smaller toll now versus a larger one later"
-related: [backdoor-roth-ira-explained, traditional-vs-roth-ira, traditional-vs-roth-401k, marginal-vs-effective-tax-rate, mega-backdoor-roth-explained]
+related: [backdoor-roth-ira-explained, traditional-vs-roth-ira, traditional-vs-roth-401k, marginal-vs-effective-tax-rate, mega-backdoor-roth-explained, required-minimum-distributions-explained]
 ---
 
 I wrote about the [backdoor Roth IRA]({{ '/backdoor-roth-ira-explained/' | relative_url }}) — a specific move for getting *new* contributions into a Roth around the income limit on contributing directly. A **Roth conversion** sounds like the same thing and isn't: it's about money that's *already* sitting in a pre-tax account, has nothing to do with any income limit, and the only question that actually matters is whether today is a cheap or expensive day to pay the tax on it.

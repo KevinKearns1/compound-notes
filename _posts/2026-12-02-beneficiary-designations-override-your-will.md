@@ -12,7 +12,7 @@ reading_time: 7
 cover: /assets/images/covers/beneficiary-designations.svg
 image: /assets/images/covers/beneficiary-designations.png
 cover_alt: "A will document and a beneficiary designation form both pointing to different names, with the beneficiary form's arrow drawn solid and winning out over the will's arrow drawn faded, illustrating how a beneficiary form overrides a will"
-related: [401k-employer-match, term-vs-whole-life-insurance, traditional-vs-roth-ira, what-is-a-roth-ira, step-up-in-basis-explained, gift-tax-explained]
+related: [401k-employer-match, term-vs-whole-life-insurance, traditional-vs-roth-ira, what-is-a-roth-ira, step-up-in-basis-explained, gift-tax-explained, required-minimum-distributions-explained]
 ---
 
 "Estate planning" has come up in passing in a few posts here — the [robo-advisor]({{ '/what-is-a-robo-advisor/' | relative_url }}) post, the [term vs. whole life]({{ '/term-vs-whole-life-insurance/' | relative_url }}) post — always as a thing that exists, never explained. Here's the one piece of it that applies to almost everyone reading this, regardless of net worth: the beneficiary form sitting on a 401(k), an IRA, or a life insurance policy, which controls where that money goes more directly than a will ever does.
