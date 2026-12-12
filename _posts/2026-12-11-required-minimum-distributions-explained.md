@@ -12,7 +12,7 @@ reading_time: 7
 cover: /assets/images/covers/required-minimum-distributions.svg
 image: /assets/images/covers/required-minimum-distributions.png
 cover_alt: "A Traditional retirement account jar with a timer counting down to age 73 and a forced drain valve opening automatically at that point, next to a Roth jar with no valve at all, illustrating required minimum distributions on Traditional accounts versus their absence on Roth accounts"
-related: [roth-conversion-explained, traditional-vs-roth-ira, traditional-vs-roth-401k, beneficiary-designations-override-your-will]
+related: [roth-conversion-explained, traditional-vs-roth-ira, traditional-vs-roth-401k, beneficiary-designations-override-your-will, inherited-ira-rules-explained]
 ---
 
 I wrote about [Roth conversions]({{ '/roth-conversion-explained/' | relative_url }}) and mentioned "an early-retirement year before Social Security or required withdrawals start" as if everyone already knew what "required withdrawals" meant. They're required minimum distributions — RMDs — and they're the other half of the Traditional-vs-Roth tradeoff this blog keeps coming back to without ever naming directly.
