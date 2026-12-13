@@ -12,7 +12,7 @@ reading_time: 7
 cover: /assets/images/covers/401k-vesting.svg
 image: /assets/images/covers/401k-vesting.png
 cover_alt: "Two identical staircases of employer 401(k) contributions, one with a single locked gate that doesn't open until the top step and one with gates that open gradually at each step, illustrating cliff vesting versus graded vesting"
-related: [401k-employer-match, traditional-vs-roth-401k, 403b-vs-457b-explained, negotiating-your-salary]
+related: [401k-employer-match, traditional-vs-roth-401k, 403b-vs-457b-explained, negotiating-your-salary, 401k-loans-explained]
 ---
 
 I wrote about [401(k) matches]({{ '/401k-employer-match/' | relative_url }}) and gave vesting exactly one paragraph: "it's worth knowing your plan's vesting schedule." True, and not nearly enough to act on — the actual schedule a specific employer uses can be the difference between walking away with every dollar of match ever contributed, or none of it, for the exact same length of time at the job.

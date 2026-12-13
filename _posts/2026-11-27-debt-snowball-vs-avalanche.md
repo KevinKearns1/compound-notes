@@ -11,7 +11,7 @@ reading_time: 7
 cover: /assets/images/covers/debt-snowball-vs-avalanche.svg
 image: /assets/images/covers/debt-snowball-vs-avalanche.png
 cover_alt: "Three debts of different sizes shown as blocks being knocked down in two different orders, one starting with the smallest block and one starting with the block that costs the most in interest"
-related: [pay-off-student-loans-or-invest, balance-transfer-credit-cards, emergency-fund-how-much, first-paycheck-what-to-do]
+related: [pay-off-student-loans-or-invest, balance-transfer-credit-cards, emergency-fund-how-much, first-paycheck-what-to-do, 401k-loans-explained]
 ---
 
 I've written about [paying off student loans vs. investing]({{ '/pay-off-student-loans-or-invest/' | relative_url }}) and about specific debt traps like [balance transfers]({{ '/balance-transfer-credit-cards/' | relative_url }}), but never the actual question that comes up the moment someone has more than one debt at the same time: which one do you pay off first? There are two competing answers, and the honest one is that they're both right, for different reasons.
