@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="A locked box labeled with a child's name and a custodian's key, with the lock shown opening on its own at a marked age line and the key becoming useless, illustrating a custodial account transferring full, irrevocable control to the child at the age of majority">
+  <defs>
+    <pattern id="hatch86" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1E2A20" stroke-width="1" opacity="0.3"/>
+    </pattern>
+    <filter id="grain86" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="400" fill="#E3E7D9"/>
+
+  <!-- left: before age of majority, locked, custodian holds the key -->
+  <g transform="translate(150,0)">
+    <text x="0" y="48" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1E2A20" opacity="0.7">before 18</text>
+    <rect x="-55" y="90" width="110" height="80" rx="4" fill="#DCE2D0" stroke="#1E2A20" stroke-width="2.2"/>
+    <text x="0" y="135" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#1E2A20" opacity="0.6">child's name</text>
+    <g transform="translate(0,90)">
+      <path d="M-12,-2 L-12,-18 Q-12,-32 0,-32 Q12,-32 12,-18 L12,-2" fill="none" stroke="#A9781F" stroke-width="5" stroke-linecap="round"/>
+      <rect x="-18" y="-6" width="36" height="28" rx="4" fill="#A9781F" stroke="#1E2A20" stroke-width="2"/>
+    </g>
+    <!-- custodian key, active, held nearby -->
+    <g transform="translate(70,210)">
+      <circle cx="0" cy="0" r="10" fill="#1B6E5C" stroke="#1E2A20" stroke-width="2"/>
+      <rect x="8" y="-2.5" width="22" height="5" fill="#1B6E5C"/>
+      <rect x="24" y="2.5" width="4" height="6" fill="#1B6E5C"/>
+    </g>
+    <text x="70" y="248" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">custodian holds it</text>
+  </g>
+
+  <!-- right: at age of majority, open on its own, key useless -->
+  <g transform="translate(440,0)">
+    <text x="0" y="48" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1E2A20" opacity="0.7">at 18</text>
+    <rect x="-55" y="90" width="110" height="80" rx="4" fill="#1B6E5C" opacity="0.18" stroke="#1E2A20" stroke-width="2.2"/>
+    <text x="0" y="135" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#1E2A20" opacity="0.6">child's name</text>
+    <!-- open shackle -->
+    <g transform="translate(-10,88) rotate(-25)">
+      <path d="M-12,-2 L-12,-18 Q-12,-32 0,-32 Q12,-32 12,-18" fill="none" stroke="#1E2A20" stroke-width="5" stroke-linecap="round" opacity="0.4"/>
+    </g>
+    <rect x="-18" y="84" width="36" height="28" rx="4" fill="#DCE2D0" stroke="#1E2A20" stroke-width="2" opacity="0.4"/>
+    <!-- custodian key, now useless -->
+    <g transform="translate(70,210)">
+      <circle cx="0" cy="0" r="10" fill="#1E2A20" opacity="0.2"/>
+      <rect x="8" y="-2.5" width="22" height="5" fill="#1E2A20" opacity="0.2"/>
+      <rect x="24" y="2.5" width="4" height="6" fill="#1E2A20" opacity="0.2"/>
+      <line x1="-14" y1="-14" x2="34" y2="14" stroke="#A9781F" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <text x="70" y="248" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">fully theirs now</text>
+  </g>
+
+  <ellipse cx="300" cy="300" rx="250" ry="9" fill="url(#hatch86)" opacity="0.2"/>
+
+  <rect width="600" height="400" filter="url(#grain86)" style="mix-blend-mode:multiply" opacity="0.5"/>
+</svg>

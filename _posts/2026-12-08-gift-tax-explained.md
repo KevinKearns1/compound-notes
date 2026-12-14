@@ -12,7 +12,7 @@ reading_time: 7
 cover: /assets/images/covers/gift-tax.svg
 image: /assets/images/covers/gift-tax.png
 cover_alt: "A wrapped gift box passing from one hand to another with a tax form hovering near the giver's side only, crossed out entirely on the receiver's side, illustrating that the giver, not the recipient, is ever responsible for gift tax"
-related: [step-up-in-basis-explained, beneficiary-designations-override-your-will, what-is-a-529-plan, what-is-cost-basis]
+related: [step-up-in-basis-explained, beneficiary-designations-override-your-will, what-is-a-529-plan, what-is-cost-basis, custodial-accounts-utma-ugma-explained]
 ---
 
 I wrote that [gifted stock doesn't get a stepped-up basis]({{ '/step-up-in-basis-explained/' | relative_url }}) the way inherited stock does, without ever addressing the word doing a lot of quiet worrying in that sentence: *tax*. "Gift tax" sounds like something that could apply to an ordinary birthday check or a down-payment assist from a parent. For the overwhelming majority of actual gifts, it doesn't, and the reason why is worth knowing precisely rather than vaguely.
