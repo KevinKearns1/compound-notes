@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Two mortgage insurance meters both rising toward 20% equity, one with a door that opens automatically at the 78% mark and one with the door welded permanently shut, illustrating conventional PMI's automatic cancellation versus FHA's MIP lasting the life of the loan">
+  <defs>
+    <pattern id="hatch88" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1E2A20" stroke-width="1" opacity="0.3"/>
+    </pattern>
+    <filter id="grain88" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="400" fill="#E3E7D9"/>
+
+  <!-- left: conventional PMI meter, door opens at 78% -->
+  <g transform="translate(160,0)">
+    <text x="0" y="48" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1E2A20" opacity="0.7">conventional PMI</text>
+    <rect x="-28" y="70" width="56" height="220" rx="28" fill="#DCE2D0" stroke="#1E2A20" stroke-width="2.2"/>
+    <rect x="-20" y="140" width="40" height="142" rx="20" fill="#1B6E5C" opacity="0.85"/>
+    <!-- the lock, open, at the 78% line -->
+    <line x1="-28" y1="140" x2="28" y2="140" stroke="#1E2A20" stroke-width="1.6" opacity="0.4" stroke-dasharray="4,3"/>
+    <g transform="translate(55,140)">
+      <path d="M-7,-2 L-7,-12 Q-7,-18 1,-18 Q9,-18 9,-12" fill="none" stroke="#A9781F" stroke-width="3" stroke-linecap="round"/>
+      <rect x="-10" y="-4" width="14" height="12" rx="2" fill="#A9781F" stroke="#1E2A20" stroke-width="1.4"/>
+    </g>
+    <text x="40" y="172" text-anchor="start" font-family="IBM Plex Mono, monospace" font-size="10" fill="#A9781F">78%: unlocks</text>
+    <text x="40" y="186" text-anchor="start" font-family="IBM Plex Mono, monospace" font-size="10" fill="#A9781F">on its own</text>
+    <text x="0" y="310" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">cancels automatically</text>
+  </g>
+
+  <!-- right: FHA MIP meter, door welded shut -->
+  <g transform="translate(430,0)">
+    <text x="0" y="48" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1E2A20" opacity="0.7">FHA MIP</text>
+    <rect x="-28" y="70" width="56" height="220" rx="28" fill="#DCE2D0" stroke="#1E2A20" stroke-width="2.2"/>
+    <rect x="-20" y="86" width="40" height="196" rx="20" fill="#54604F" opacity="0.85"/>
+    <!-- the lock, permanently shut, no key works -->
+    <line x1="-28" y1="140" x2="28" y2="140" stroke="#1E2A20" stroke-width="1.6" opacity="0.4" stroke-dasharray="4,3"/>
+    <g transform="translate(55,140)">
+      <path d="M-7,-2 L-7,-12 Q-7,-18 1,-18 Q9,-18 9,-12 L9,-2" fill="none" stroke="#A9781F" stroke-width="3" stroke-linecap="round"/>
+      <rect x="-10" y="-4" width="14" height="12" rx="2" fill="#A9781F" stroke="#1E2A20" stroke-width="1.4"/>
+      <line x1="-16" y1="-20" x2="16" y2="12" stroke="#1E2A20" stroke-width="2.4" stroke-linecap="round" opacity="0.7"/>
+    </g>
+    <text x="40" y="172" text-anchor="start" font-family="IBM Plex Mono, monospace" font-size="10" fill="#A9781F">never unlocks</text>
+    <text x="40" y="186" text-anchor="start" font-family="IBM Plex Mono, monospace" font-size="10" fill="#A9781F">on its own</text>
+    <text x="0" y="310" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">lasts the life of the loan</text>
+  </g>
+
+  <ellipse cx="300" cy="340" rx="250" ry="9" fill="url(#hatch88)" opacity="0.2"/>
+
+  <rect width="600" height="400" filter="url(#grain88)" style="mix-blend-mode:multiply" opacity="0.5"/>
+</svg>
