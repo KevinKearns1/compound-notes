@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="A bond-shaped block and a stock-shaped block, each sorted into one of two containers labeled taxable and tax-advantaged, with the bond routed into the tax-advantaged container and the stock routed into the taxable one, illustrating asset location">
+  <defs>
+    <pattern id="hatch89" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1E2A20" stroke-width="1" opacity="0.3"/>
+    </pattern>
+    <filter id="grain89" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+    <marker id="arrowloc" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#1E2A20" opacity="0.5"/>
+    </marker>
+  </defs>
+
+  <rect width="600" height="400" fill="#E3E7D9"/>
+
+  <!-- top row: the two source assets -->
+  <g transform="translate(220,90)">
+    <rect x="-34" y="-24" width="68" height="48" rx="4" fill="#A9781F" stroke="#1E2A20" stroke-width="2.2"/>
+    <text x="0" y="6" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#E3E7D9">bond</text>
+  </g>
+  <g transform="translate(380,90)">
+    <rect x="-34" y="-24" width="68" height="48" rx="4" fill="#1B6E5C" stroke="#1E2A20" stroke-width="2.2"/>
+    <text x="0" y="6" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#E3E7D9">stock</text>
+  </g>
+
+  <!-- crossing arrows -->
+  <path d="M195,112 Q180,200 165,255" fill="none" stroke="#1E2A20" stroke-width="2" opacity="0.5" marker-end="url(#arrowloc)"/>
+  <path d="M405,112 Q420,200 435,255" fill="none" stroke="#1E2A20" stroke-width="2" opacity="0.5" marker-end="url(#arrowloc)"/>
+
+  <!-- bottom row: the two account containers -->
+  <g transform="translate(150,290)">
+    <rect x="-70" y="-30" width="140" height="80" rx="6" fill="#1B6E5C" opacity="0.15" stroke="#1E2A20" stroke-width="2.2"/>
+    <text x="0" y="-6" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1E2A20" opacity="0.7">tax-advantaged</text>
+    <text x="0" y="18" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">IRA / 401(k)</text>
+    <text x="0" y="34" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">shelters annual income</text>
+  </g>
+  <g transform="translate(450,290)">
+    <rect x="-70" y="-30" width="140" height="80" rx="6" fill="#A9781F" opacity="0.15" stroke="#1E2A20" stroke-width="2.2"/>
+    <text x="0" y="-6" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1E2A20" opacity="0.7">taxable</text>
+    <text x="0" y="18" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">brokerage account</text>
+    <text x="0" y="34" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">already tax-efficient</text>
+  </g>
+
+  <ellipse cx="300" cy="360" rx="250" ry="9" fill="url(#hatch89)" opacity="0.2"/>
+
+  <rect width="600" height="400" filter="url(#grain89)" style="mix-blend-mode:multiply" opacity="0.5"/>
+</svg>
