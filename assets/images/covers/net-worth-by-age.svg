@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="A staircase of age brackets with two separate lines plotted above it, a jagged average line pulled sharply upward and a steadier median line running well below it, illustrating how extreme wealth at the top skews the average net worth figure for every age group">
+  <defs>
+    <pattern id="hatch90" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1E2A20" stroke-width="1" opacity="0.3"/>
+    </pattern>
+    <filter id="grain90" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="400" fill="#E3E7D9"/>
+
+  <!-- axis -->
+  <line x1="70" y1="330" x2="540" y2="330" stroke="#1E2A20" stroke-width="2" opacity="0.5"/>
+  <line x1="70" y1="330" x2="70" y2="60" stroke="#1E2A20" stroke-width="2" opacity="0.5"/>
+
+  <!-- age-bracket staircase, faint background steps -->
+  <g fill="#DCE2D0" stroke="#1E2A20" stroke-width="1.6" opacity="0.6">
+    <rect x="95" y="300" width="70" height="30"/>
+    <rect x="175" y="270" width="70" height="60"/>
+    <rect x="255" y="235" width="70" height="95"/>
+    <rect x="335" y="200" width="70" height="130"/>
+    <rect x="415" y="175" width="70" height="155"/>
+  </g>
+  <text x="130" y="345" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#1E2A20" opacity="0.5">&lt;35</text>
+  <text x="210" y="345" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#1E2A20" opacity="0.5">35-44</text>
+  <text x="290" y="345" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#1E2A20" opacity="0.5">45-54</text>
+  <text x="370" y="345" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#1E2A20" opacity="0.5">55-64</text>
+  <text x="450" y="345" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#1E2A20" opacity="0.5">65-74</text>
+
+  <!-- the steady median line -->
+  <path d="M130,297 L210,267 L290,232 L370,197 L450,172" fill="none" stroke="#1B6E5C" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="450" cy="172" r="5" fill="#1B6E5C"/>
+  <text x="460" y="168" text-anchor="start" font-family="IBM Plex Mono, monospace" font-size="11" fill="#1B6E5C">median</text>
+
+  <!-- the jagged, sharply pulled-up average line -->
+  <path d="M130,280 L210,210 L290,235 L370,120 L450,90" fill="none" stroke="#A9781F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="450" cy="90" r="5" fill="#A9781F"/>
+  <text x="460" y="94" text-anchor="start" font-family="IBM Plex Mono, monospace" font-size="11" fill="#A9781F">average</text>
+
+  <text x="300" y="45" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1E2A20" opacity="0.6">same age group, two very different numbers</text>
+
+  <ellipse cx="300" cy="360" rx="250" ry="7" fill="url(#hatch90)" opacity="0.2"/>
+
+  <rect width="600" height="400" filter="url(#grain90)" style="mix-blend-mode:multiply" opacity="0.5"/>
+</svg>
