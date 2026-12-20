@@ -12,7 +12,7 @@ reading_time: 7
 cover: /assets/images/covers/deductible-copay-coinsurance.svg
 image: /assets/images/covers/deductible-copay-coinsurance.png
 cover_alt: "A single large medical bill passing through three sequential gates labeled deductible, coinsurance, and out-of-pocket max, with the portion paid by the patient shrinking at each gate until it reaches zero"
-related: [what-is-an-hsa, fsa-vs-hsa, emergency-fund-how-much, disability-insurance-explained]
+related: [what-is-an-hsa, fsa-vs-hsa, emergency-fund-how-much, disability-insurance-explained, cobra-health-insurance-explained]
 ---
 
 I've used "deductible," "HDHP," and "out-of-pocket cost" across the [HSA]({{ '/what-is-an-hsa/' | relative_url }}) and [FSA vs. HSA]({{ '/fsa-vs-hsa/' | relative_url }}) posts without ever explaining what they actually mean, together, as a sequence — not four isolated vocabulary words, but the literal order your own money gets spent in during a real medical bill.

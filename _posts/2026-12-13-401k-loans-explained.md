@@ -12,7 +12,7 @@ reading_time: 7
 cover: /assets/images/covers/401k-loans.svg
 image: /assets/images/covers/401k-loans.png
 cover_alt: "A 401(k) jar with a portion of its coins on a bridge leading back into the jar, with the bridge shown intact in one scenario and snapped in the middle in another labeled job loss, illustrating a 401(k) loan's repayment path and what happens to it if employment ends"
-related: [401k-employer-match, 401k-vesting-schedules-explained, emergency-fund-how-much, debt-snowball-vs-avalanche]
+related: [401k-employer-match, 401k-vesting-schedules-explained, emergency-fund-how-much, debt-snowball-vs-avalanche, cobra-health-insurance-explained]
 ---
 
 A [401(k) match]({{ '/401k-employer-match/' | relative_url }}) and a [vesting schedule]({{ '/401k-vesting-schedules-explained/' | relative_url }}) both decide what belongs to someone inside their 401(k). A 401(k) loan is a completely different question: borrowing against a balance that's already fully theirs — and the real risk in doing that isn't the one most people argue about.
