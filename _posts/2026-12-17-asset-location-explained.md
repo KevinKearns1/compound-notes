@@ -12,7 +12,7 @@ reading_time: 7
 cover: /assets/images/covers/asset-location.svg
 image: /assets/images/covers/asset-location.png
 cover_alt: "A bond-shaped block and a stock-shaped block, each sorted into one of two containers labeled taxable and tax-advantaged, with the bond routed into the tax-advantaged container and the stock routed into the taxable one, illustrating asset location"
-related: [stocks-vs-bonds-by-age, traditional-vs-roth-ira, what-is-a-bond, capital-gains-tax-explained, index-funds-vs-individual-stocks]
+related: [stocks-vs-bonds-by-age, traditional-vs-roth-ira, what-is-a-bond, capital-gains-tax-explained, index-funds-vs-individual-stocks, tax-loss-harvesting-wash-sale-rule]
 ---
 
 I've written about [stocks vs. bonds by age]({{ '/stocks-vs-bonds-by-age/' | relative_url }}), [Traditional vs. Roth accounts]({{ '/traditional-vs-roth-ira/' | relative_url }}), and [capital gains]({{ '/capital-gains-tax-explained/' | relative_url }}) separately — none of them answer the question that comes up once someone actually has money spread across more than one account type: given a mix of stocks and bonds, which one goes in which account?

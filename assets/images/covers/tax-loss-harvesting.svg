@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="A losing stock position being sold, splitting into two paths: buying the identical fund back within sixty one days marked with a red X and the loss disallowed, or swapping into a similar but different fund marked with a green checkmark and the loss still counting">
+  <defs>
+    <pattern id="hatch93" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1E2A20" stroke-width="1" opacity="0.3"/>
+    </pattern>
+    <filter id="grain93" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+    <marker id="arrowtlh93" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#1E2A20" opacity="0.5"/>
+    </marker>
+  </defs>
+
+  <rect width="600" height="400" fill="#E3E7D9"/>
+
+  <text x="300" y="34" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1E2A20" opacity="0.6">sell the loss, mind the 61 days</text>
+
+  <!-- the losing position, sold -->
+  <text x="300" y="62" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1E2A20" opacity="0.75">sold at a loss</text>
+  <g transform="translate(300,96)">
+    <rect x="-42" y="-26" width="84" height="52" rx="4" fill="#DCE2D0" stroke="#1E2A20" stroke-width="2"/>
+    <polyline points="-26,-10 -10,2 4,-6 26,14" fill="none" stroke="#A9781F" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <text x="300" y="142" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.6">$3,000 loss</text>
+
+  <!-- diverging arrows -->
+  <path d="M272,120 C 220,150 190,165 165,185" fill="none" stroke="#1E2A20" stroke-width="1.6" opacity="0.45" marker-end="url(#arrowtlh93)" stroke-dasharray="3,3"/>
+  <path d="M328,120 C 380,150 410,165 435,185" fill="none" stroke="#1E2A20" stroke-width="1.6" opacity="0.45" marker-end="url(#arrowtlh93)" stroke-dasharray="3,3"/>
+
+  <!-- left path: buy identical fund back fast -->
+  <text x="150" y="205" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#1E2A20" opacity="0.75">buy it back fast</text>
+  <g transform="translate(150,245)">
+    <rect x="-46" y="-28" width="92" height="56" rx="4" fill="#A9781F" opacity="0.14" stroke="#1E2A20" stroke-width="1.6" stroke-dasharray="4,3"/>
+    <text x="0" y="-4" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#1E2A20" opacity="0.65">same fund</text>
+    <circle cx="0" cy="16" r="12" fill="none" stroke="#8A3B2E" stroke-width="2.6"/>
+    <line x1="-7" y1="9" x2="7" y2="23" stroke="#8A3B2E" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="7" y1="9" x2="-7" y2="23" stroke="#8A3B2E" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+  <text x="150" y="292" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.6">loss disallowed</text>
+
+  <!-- mini 61-day timeline under left path -->
+  <line x1="80" y1="316" x2="220" y2="316" stroke="#1E2A20" stroke-width="1.3" opacity="0.4"/>
+  <circle cx="110" cy="316" r="2.6" fill="#1E2A20" opacity="0.55"/>
+  <circle cx="150" cy="316" r="2.6" fill="#1E2A20" opacity="0.55"/>
+  <circle cx="190" cy="316" r="2.6" fill="#1E2A20" opacity="0.55"/>
+  <text x="110" y="330" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="#1E2A20" opacity="0.5">-30</text>
+  <text x="150" y="330" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="#1E2A20" opacity="0.5">sale</text>
+  <text x="190" y="330" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="#1E2A20" opacity="0.5">+30</text>
+
+  <!-- right path: swap to a similar but different fund -->
+  <text x="450" y="205" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#1E2A20" opacity="0.75">swap to something similar</text>
+  <g transform="translate(450,245)">
+    <rect x="-46" y="-28" width="92" height="56" rx="4" fill="#1B6E5C" opacity="0.16" stroke="#1E2A20" stroke-width="1.6"/>
+    <text x="0" y="-4" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#1E2A20" opacity="0.65">different fund</text>
+    <circle cx="0" cy="16" r="12" fill="none" stroke="#12503F" stroke-width="2.6"/>
+    <path d="M-6,16 L-1,22 L7,8" fill="none" stroke="#12503F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="450" y="292" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.6">loss still counts</text>
+
+  <text x="300" y="360" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">a sale is a sale - the buyback decides whether the loss sticks</text>
+
+  <ellipse cx="300" cy="384" rx="250" ry="6" fill="url(#hatch93)" opacity="0.2"/>
+
+  <rect width="600" height="400" filter="url(#grain93)" style="mix-blend-mode:multiply" opacity="0.5"/>
+</svg>
