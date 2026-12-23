@@ -11,7 +11,7 @@ reading_time: 7
 cover: /assets/images/covers/umbrella-insurance.svg
 image: /assets/images/covers/umbrella-insurance.png
 cover_alt: "A small umbrella labeled $100k liability with a much larger umbrella opening above it labeled $1 million, illustrating umbrella insurance extending liability protection beyond an underlying policy's limit"
-related: [renters-insurance-explained, homeowners-insurance-explained, what-is-net-worth]
+related: [renters-insurance-explained, homeowners-insurance-explained, what-is-net-worth, car-insurance-liability-coverage-explained]
 ---
 
 I've mentioned liability coverage "commonly up to $100,000 or more" in both the [renters insurance]({{ '/renters-insurance-explained/' | relative_url }}) and [homeowners insurance]({{ '/homeowners-insurance-explained/' | relative_url }}) posts without ever asking the obvious follow-up: what happens if a real claim costs more than that? There's a specific, relatively cheap policy built for exactly this gap, and almost nobody outside of insurance agents brings it up unprompted.
