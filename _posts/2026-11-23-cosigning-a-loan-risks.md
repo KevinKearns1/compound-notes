@@ -12,7 +12,7 @@ reading_time: 7
 cover: /assets/images/covers/cosigning-loan.svg
 image: /assets/images/covers/cosigning-loan.png
 cover_alt: "Two chains, one labeled you and one labeled borrower, both looped through the same ring on a loan document, with a door behind it that has no visible handle, illustrating that a cosigner shares full responsibility for a loan with no easy way to exit it"
-related: [how-much-house-can-you-afford, what-actually-moves-your-credit-score, how-to-build-credit-from-scratch]
+related: [how-much-house-can-you-afford, what-actually-moves-your-credit-score, how-to-build-credit-from-scratch, federal-vs-private-student-loans]
 ---
 
 I mentioned [co-signed debt]({{ '/term-vs-whole-life-insurance/' | relative_url }}) in passing without ever explaining what cosigning actually commits a person to — it's not a reference or a formality, and the way out of it is often much harder to find than people assume going in.

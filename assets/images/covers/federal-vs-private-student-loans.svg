@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Two loan cards side by side, one labeled federal with a fixed uniform rate set by law and no credit check, the other labeled private with a rate priced to the borrower's credit, a credit check, and a cosigner icon, compared across three rows covering rate-setting, credit checks, and legal protections">
+  <defs>
+    <pattern id="hatch95" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1E2A20" stroke-width="1" opacity="0.3"/>
+    </pattern>
+    <filter id="grain95" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="400" fill="#E3E7D9"/>
+
+  <text x="300" y="30" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1E2A20" opacity="0.6">same word, two different loans</text>
+
+  <!-- federal card -->
+  <text x="170" y="60" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1E2A20" opacity="0.8">federal</text>
+  <g transform="translate(170,100)">
+    <rect x="-70" y="-32" width="140" height="64" rx="5" fill="#1B6E5C" opacity="0.14" stroke="#1E2A20" stroke-width="2"/>
+    <rect x="-18" y="-16" width="36" height="32" rx="3" fill="none" stroke="#12503F" stroke-width="2.4"/>
+    <line x1="-10" y1="-6" x2="10" y2="-6" stroke="#12503F" stroke-width="2"/>
+    <line x1="-10" y1="2" x2="10" y2="2" stroke="#12503F" stroke-width="2"/>
+    <line x1="-10" y1="10" x2="4" y2="10" stroke="#12503F" stroke-width="2"/>
+  </g>
+  <text x="170" y="150" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#1E2A20" opacity="0.6">one fixed rate,</text>
+  <text x="170" y="163" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#1E2A20" opacity="0.6">same for everyone</text>
+
+  <!-- private card -->
+  <text x="430" y="60" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1E2A20" opacity="0.8">private</text>
+  <g transform="translate(430,100)">
+    <rect x="-70" y="-32" width="140" height="64" rx="5" fill="#A9781F" opacity="0.16" stroke="#1E2A20" stroke-width="2"/>
+    <circle cx="-8" cy="-6" r="13" fill="none" stroke="#A9781F" stroke-width="2.6"/>
+    <line x1="2" y1="4" x2="14" y2="16" stroke="#A9781F" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="22" cy="-18" r="7" fill="none" stroke="#54604F" stroke-width="2"/>
+    <path d="M14,-4 C14,-12 30,-12 30,-4" fill="none" stroke="#54604F" stroke-width="2"/>
+  </g>
+  <text x="430" y="150" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#1E2A20" opacity="0.6">priced to your credit,</text>
+  <text x="430" y="163" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#1E2A20" opacity="0.6">often needs a cosigner</text>
+
+  <line x1="300" y1="55" x2="300" y2="330" stroke="#1E2A20" stroke-width="1.2" opacity="0.25" stroke-dasharray="2,4"/>
+
+  <!-- comparison rows -->
+  <text x="170" y="210" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.7">set by a fixed formula</text>
+  <text x="430" y="210" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.7">fixed or variable</text>
+
+  <text x="170" y="245" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.7">no credit check</text>
+  <text x="430" y="245" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.7">credit check required</text>
+
+  <text x="170" y="280" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.7">protections set by law</text>
+  <text x="430" y="280" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.7">lender's discretion only</text>
+
+  <text x="300" y="325" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">the name on the paperwork decides more than the rate</text>
+
+  <ellipse cx="300" cy="358" rx="250" ry="6" fill="url(#hatch95)" opacity="0.2"/>
+
+  <rect width="600" height="400" filter="url(#grain95)" style="mix-blend-mode:multiply" opacity="0.5"/>
+</svg>
