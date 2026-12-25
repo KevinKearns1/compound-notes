@@ -12,7 +12,7 @@ reading_time: 7
 cover: /assets/images/covers/first-time-homebuyer.svg
 image: /assets/images/covers/first-time-homebuyer.png
 cover_alt: "A house key with a two-year calendar loop wrapped around its handle, next to a small IRA jar with a $10,000 slice marked exempt from its usual penalty seal, illustrating the first-time homebuyer definition and the IRA withdrawal exception"
-related: [renting-vs-buying-a-home, how-much-house-can-you-afford, traditional-vs-roth-ira, required-minimum-distributions-explained, pmi-vs-fha-mip-explained]
+related: [renting-vs-buying-a-home, how-much-house-can-you-afford, traditional-vs-roth-ira, required-minimum-distributions-explained, pmi-vs-fha-mip-explained, rule-of-55-and-72t-sepp-explained]
 ---
 
 I wrote about [renting vs. buying]({{ '/renting-vs-buying-a-home/' | relative_url }}) and [how much house you can afford]({{ '/how-much-house-can-you-afford/' | relative_url }}) without ever covering the programs built specifically around a first purchase. The most useful fact in all of them: "first-time homebuyer" almost never means literally never having owned a home.

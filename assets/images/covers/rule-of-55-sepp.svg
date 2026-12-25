@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="A wall marked ten percent early withdrawal penalty with two narrow doors cut into it, one labeled Rule of 55 open only to a current employer's plan after age fifty five, the other labeled 72(t) SEPP open at any age but requiring a fixed payment schedule of five or more years">
+  <defs>
+    <pattern id="hatch96" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1E2A20" stroke-width="1" opacity="0.3"/>
+    </pattern>
+    <filter id="grain96" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="400" fill="#E3E7D9"/>
+
+  <text x="300" y="30" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1E2A20" opacity="0.6">the 10% early withdrawal penalty, before 59½</text>
+
+  <!-- the wall -->
+  <rect x="70" y="80" width="460" height="150" fill="#A9781F" opacity="0.14" stroke="#1E2A20" stroke-width="2"/>
+  <text x="300" y="165" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#1E2A20" opacity="0.18">10%</text>
+
+  <!-- left door: rule of 55 -->
+  <text x="185" y="73" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" fill="#1E2A20" opacity="0.8">rule of 55</text>
+  <rect x="150" y="80" width="70" height="150" fill="#F6F7F0" stroke="#1E2A20" stroke-width="2"/>
+  <g transform="translate(185,125)">
+    <rect x="-16" y="-14" width="32" height="28" rx="2" fill="none" stroke="#1B6E5C" stroke-width="2.2"/>
+    <line x1="-16" y1="-6" x2="16" y2="-6" stroke="#1B6E5C" stroke-width="2"/>
+    <line x1="-8" y1="-18" x2="-8" y2="-10" stroke="#1B6E5C" stroke-width="2" stroke-linecap="round"/>
+    <line x1="8" y1="-18" x2="8" y2="-10" stroke="#1B6E5C" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="185" y="160" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#1E2A20" opacity="0.7">age 55</text>
+  <text x="185" y="178" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#1E2A20" opacity="0.55">this plan only</text>
+  <text x="185" y="252" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#1E2A20" opacity="0.6">separate in or after</text>
+  <text x="185" y="265" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#1E2A20" opacity="0.6">the year you turn 55</text>
+
+  <!-- right door: 72(t) SEPP -->
+  <text x="415" y="73" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" fill="#1E2A20" opacity="0.8">72(t) SEPP</text>
+  <rect x="380" y="80" width="70" height="150" fill="#F6F7F0" stroke="#1E2A20" stroke-width="2"/>
+  <g transform="translate(415,125)">
+    <circle cx="-8" cy="0" r="9" fill="none" stroke="#54604F" stroke-width="2.4"/>
+    <circle cx="8" cy="0" r="9" fill="none" stroke="#54604F" stroke-width="2.4"/>
+  </g>
+  <text x="415" y="160" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#1E2A20" opacity="0.7">any age</text>
+  <text x="415" y="178" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#1E2A20" opacity="0.55">5+ yrs locked in</text>
+  <text x="415" y="252" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#1E2A20" opacity="0.6">break the schedule and the</text>
+  <text x="415" y="265" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#1E2A20" opacity="0.6">penalty applies retroactively</text>
+
+  <text x="300" y="350" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">both remove the penalty - neither removes the income tax</text>
+
+  <ellipse cx="300" cy="378" rx="250" ry="6" fill="url(#hatch96)" opacity="0.2"/>
+
+  <rect width="600" height="400" filter="url(#grain96)" style="mix-blend-mode:multiply" opacity="0.5"/>
+</svg>
