@@ -12,7 +12,7 @@ reading_time: 7
 cover: /assets/images/covers/pmi-vs-mip.svg
 image: /assets/images/covers/pmi-vs-mip.png
 cover_alt: "Two mortgage insurance meters both rising toward 20% equity, one with a door that opens automatically at the 78% mark and one with the door welded permanently shut, illustrating conventional PMI's automatic cancellation versus FHA's MIP lasting the life of the loan"
-related: [extra-mortgage-payments-or-invest, first-time-homebuyer-programs-explained, how-much-house-can-you-afford, what-is-apr]
+related: [extra-mortgage-payments-or-invest, first-time-homebuyer-programs-explained, how-much-house-can-you-afford, what-is-apr, house-hacking-explained]
 ---
 
 I called PMI removal a "clear, guaranteed win" in the [extra mortgage payments post]({{ '/extra-mortgage-payments-or-invest/' | relative_url }}), and flagged FHA loans as a low-down-payment option in the [first-time homebuyer post]({{ '/first-time-homebuyer-programs-explained/' | relative_url }}), without ever connecting the two. That's a real gap: FHA's version of mortgage insurance doesn't play by the same rules PMI does, and assuming otherwise is a genuinely expensive mistake.
