@@ -12,7 +12,7 @@ reading_time: 7
 cover: /assets/images/covers/inherited-ira-rules.svg
 image: /assets/images/covers/inherited-ira-rules.png
 cover_alt: "A ten-year countdown track for an inherited IRA with small required stops along the way in one branch and no stops at all in another branch, converging on the same final empty mark at year ten, illustrating the split outcome in the inherited IRA 10-year rule"
-related: [required-minimum-distributions-explained, beneficiary-designations-override-your-will, step-up-in-basis-explained, traditional-vs-roth-ira]
+related: [required-minimum-distributions-explained, beneficiary-designations-override-your-will, step-up-in-basis-explained, traditional-vs-roth-ira, what-is-probate-living-trust-explained]
 ---
 
 I mentioned yesterday, in the [RMD post]({{ '/required-minimum-distributions-explained/' | relative_url }}), that inherited IRAs follow a 10-year rule "specific enough to deserve its own closer look." That undersold it — this is a rule the IRS itself spent until 2024 finalizing, because the first version left out an entire category of required annual withdrawals that most people assumed didn't apply.

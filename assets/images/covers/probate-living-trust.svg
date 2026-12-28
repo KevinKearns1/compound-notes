@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="A house and a brokerage account both facing a courthouse-shaped probate gate costing 3 to 8 percent of the estate and taking 6 months to 2 years, with the account bypassing it directly through a beneficiary form and the house bypassing it only after being retitled into a trust box, both arriving at the heir">
+  <defs>
+    <pattern id="hatch98" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1E2A20" stroke-width="1" opacity="0.3"/>
+    </pattern>
+    <filter id="grain98" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+    <marker id="arrowprob98" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#1E2A20" opacity="0.5"/>
+    </marker>
+  </defs>
+
+  <rect width="600" height="400" fill="#E3E7D9"/>
+
+  <text x="300" y="30" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1E2A20" opacity="0.6">two ways around the probate gate</text>
+
+  <!-- house, top left -->
+  <g transform="translate(90,108)">
+    <polygon points="0,-20 -22,0 22,0" fill="#DCE2D0" stroke="#1E2A20" stroke-width="2"/>
+    <rect x="-18" y="0" width="36" height="24" fill="#DCE2D0" stroke="#1E2A20" stroke-width="2"/>
+  </g>
+  <text x="90" y="148" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#1E2A20" opacity="0.65">house</text>
+
+  <!-- account, lower left -->
+  <g transform="translate(90,195)">
+    <rect x="-22" y="-16" width="44" height="32" rx="3" fill="#DCE2D0" stroke="#1E2A20" stroke-width="2"/>
+    <line x1="-12" y1="-6" x2="12" y2="-6" stroke="#1E2A20" stroke-width="1.4" opacity="0.5"/>
+    <line x1="-12" y1="2" x2="12" y2="2" stroke="#1E2A20" stroke-width="1.4" opacity="0.5"/>
+    <line x1="-12" y1="10" x2="4" y2="10" stroke="#1E2A20" stroke-width="1.4" opacity="0.5"/>
+  </g>
+  <text x="90" y="230" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#1E2A20" opacity="0.65">account</text>
+
+  <!-- the probate gate -->
+  <g transform="translate(300,0)">
+    <polygon points="0,150 -42,178 42,178" fill="#A9781F" opacity="0.2" stroke="#1E2A20" stroke-width="2"/>
+    <rect x="-42" y="178" width="84" height="55" fill="#A9781F" opacity="0.14" stroke="#1E2A20" stroke-width="2"/>
+    <line x1="-24" y1="178" x2="-24" y2="233" stroke="#1E2A20" stroke-width="2" opacity="0.5"/>
+    <line x1="0" y1="178" x2="0" y2="233" stroke="#1E2A20" stroke-width="2" opacity="0.5"/>
+    <line x1="24" y1="178" x2="24" y2="233" stroke="#1E2A20" stroke-width="2" opacity="0.5"/>
+  </g>
+  <text x="300" y="252" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1E2A20" opacity="0.8">probate</text>
+  <text x="300" y="267" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#1E2A20" opacity="0.6">3-8% of the estate</text>
+  <text x="300" y="280" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#1E2A20" opacity="0.6">6 months - 2 years</text>
+
+  <!-- trust box, on the house's bypass path -->
+  <rect x="278" y="60" width="44" height="26" rx="3" fill="#1B6E5C" opacity="0.18" stroke="#1E2A20" stroke-width="1.6"/>
+  <text x="300" y="77" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#1E2A20" opacity="0.7">trust</text>
+  <text x="300" y="48" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#1E2A20" opacity="0.55">house: retitled into trust</text>
+
+  <!-- house bypass arc, through the trust box -->
+  <path d="M112,100 Q 200,55 278,70" fill="none" stroke="#1E2A20" stroke-width="1.5" opacity="0.5" stroke-dasharray="3,3"/>
+  <path d="M322,70 Q 400,55 490,100" fill="none" stroke="#1E2A20" stroke-width="1.5" opacity="0.5" stroke-dasharray="3,3" marker-end="url(#arrowprob98)"/>
+
+  <!-- account bypass arc, direct -->
+  <path d="M112,195 Q 300,118 488,120" fill="none" stroke="#1E2A20" stroke-width="1.5" opacity="0.5" stroke-dasharray="3,3" marker-end="url(#arrowprob98)"/>
+  <text x="300" y="112" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#1E2A20" opacity="0.55">account: beneficiary form</text>
+
+  <!-- heir, right -->
+  <circle cx="510" cy="108" r="14" fill="none" stroke="#1B6E5C" stroke-width="2.4"/>
+  <path d="M504,108 L509,114 L518,102" fill="none" stroke="#1B6E5C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="510" y="140" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#1E2A20" opacity="0.65">heir</text>
+
+  <text x="300" y="350" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.55">a trust only bypasses the gate for what's actually been retitled into it</text>
+
+  <ellipse cx="300" cy="378" rx="250" ry="6" fill="url(#hatch98)" opacity="0.2"/>
+
+  <rect width="600" height="400" filter="url(#grain98)" style="mix-blend-mode:multiply" opacity="0.5"/>
+</svg>
