@@ -12,7 +12,7 @@ reading_time: 7
 cover: /assets/images/covers/tax-loss-harvesting.svg
 image: /assets/images/covers/tax-loss-harvesting.png
 cover_alt: "A losing stock position being sold and its loss flowing to offset a gain elsewhere, with a 61-day calendar band blocking a too-soon repurchase of the identical position and a side path showing a similar-but-different fund allowed through immediately"
-related: [capital-gains-tax-explained, what-is-a-robo-advisor, what-is-cost-basis, asset-location-explained]
+related: [capital-gains-tax-explained, what-is-a-robo-advisor, what-is-cost-basis, asset-location-explained, rsu-espp-taxes-explained]
 ---
 
 I called tax-loss harvesting "the basic idea" in one sentence while explaining [capital gains tax]({{ '/capital-gains-tax-explained/' | relative_url }}), and then moved on. The [robo-advisor post]({{ '/what-is-a-robo-advisor/' | relative_url }}) called it "a real technique touched on" there, as if the full explanation lived somewhere else. It didn't, until now - and the part that actually trips people up, the wash sale rule, never got mentioned at all.
