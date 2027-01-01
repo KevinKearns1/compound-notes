@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="A three-cell card comparing 2026 to 2027 contribution limits: 401(k) rising from $24,500 to $25,500, IRA unchanged at $7,500 both years, and HSA self-only coverage rising from $4,400 to $4,500">
+  <defs>
+    <pattern id="hatch101" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1E2A20" stroke-width="1" opacity="0.3"/>
+    </pattern>
+    <filter id="grain101" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="400" fill="#E3E7D9"/>
+
+  <text x="300" y="30" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1E2A20" opacity="0.6">2027 contribution limits, at a glance</text>
+
+  <!-- three-cell card -->
+  <rect x="60" y="90" width="480" height="140" rx="5" fill="#DCE2D0" stroke="#1E2A20" stroke-width="2"/>
+  <line x1="220" y1="90" x2="220" y2="230" stroke="#1E2A20" stroke-width="1.4" opacity="0.4"/>
+  <line x1="380" y1="90" x2="380" y2="230" stroke="#1E2A20" stroke-width="1.4" opacity="0.4"/>
+
+  <!-- 401(k) cell -->
+  <text x="140" y="115" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1E2A20" opacity="0.8">401(k)</text>
+  <text x="140" y="148" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#1E2A20" opacity="0.55">$24,500</text>
+  <path d="M133,168 L140,158 L147,168 Z" fill="#1B6E5C"/>
+  <text x="140" y="197" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" fill="#12503F">$25,500</text>
+
+  <!-- IRA cell -->
+  <text x="300" y="115" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1E2A20" opacity="0.8">IRA</text>
+  <text x="300" y="148" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#1E2A20" opacity="0.55">$7,500</text>
+  <line x1="293" y1="160" x2="307" y2="160" stroke="#1E2A20" stroke-width="2.2" opacity="0.6"/>
+  <line x1="293" y1="166" x2="307" y2="166" stroke="#1E2A20" stroke-width="2.2" opacity="0.6"/>
+  <text x="300" y="197" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" fill="#1E2A20" opacity="0.75">$7,500</text>
+
+  <!-- HSA cell -->
+  <text x="460" y="112" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1E2A20" opacity="0.8">HSA</text>
+  <text x="460" y="124" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8" fill="#1E2A20" opacity="0.5">self-only</text>
+  <text x="460" y="150" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#1E2A20" opacity="0.55">$4,400</text>
+  <path d="M453,168 L460,158 L467,168 Z" fill="#1B6E5C"/>
+  <text x="460" y="197" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" fill="#12503F">$4,500</text>
+
+  <text x="300" y="255" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1E2A20" opacity="0.6">most limits rose for 2027 - IRAs held flat, again</text>
+  <text x="300" y="275" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#1E2A20" opacity="0.5">full 401(k)/403(b)/457, catch-up, family HSA, and FSA numbers inside</text>
+
+  <ellipse cx="300" cy="358" rx="250" ry="6" fill="url(#hatch101)" opacity="0.2"/>
+
+  <rect width="600" height="400" filter="url(#grain101)" style="mix-blend-mode:multiply" opacity="0.5"/>
+</svg>

@@ -12,7 +12,7 @@ reading_time: 7
 cover: /assets/images/covers/excess-contribution-penalty.svg
 image: /assets/images/covers/excess-contribution-penalty.png
 cover_alt: "Two contribution jars overflowing past their limit line, one dripping a small repeating 6% penalty each year it stays overfilled, the other shown taxed once going in and taxed again later coming out if a stricter April 15 deadline is missed"
-related: [sep-ira-vs-solo-401k, 403b-vs-457b-explained, mega-backdoor-roth-explained, backdoor-roth-ira-explained]
+related: [sep-ira-vs-solo-401k, 403b-vs-457b-explained, mega-backdoor-roth-explained, backdoor-roth-ira-explained, 2027-contribution-limits-401k-ira-hsa]
 ---
 
 I've quoted the exact dollar contribution limits for IRAs, 401(k)s, SEP-IRAs, and 403(b)s in enough posts now that the numbers probably blur together. What I've never covered: what actually happens if you (or your payroll system, or a job change mid-year) push past one of those limits. The two main cases - an IRA and a 401(k) - aren't the same mistake, and one of them is genuinely worse than the other.
